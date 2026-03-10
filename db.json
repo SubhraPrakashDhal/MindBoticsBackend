@@ -1,0 +1,107 @@
+{
+  "userdata": [
+    {
+      "id": "95c1",
+      "username": "Subhra",
+      "fullname": "Subhra Prakash Dhal",
+      "email": "subhraprakashdhal1@gmail.com",
+      "password": "1234",
+      "mobileno": "9827765986",
+      "role": "employee"
+    },
+    {
+      "id": "3629",
+      "username": "kajal",
+      "fullname": "kajal kumari",
+      "email": "kajal@gmail.com",
+      "password": "1234",
+      "mobileno": "123456789",
+      "role": "employee"
+    },
+    {
+      "id": "531a",
+      "username": "manas",
+      "fullname": "manas dash",
+      "email": "manasdash@gmail.com",
+      "password": "123",
+      "mobileno": "123456789",
+      "role": "employee"
+    },
+    {
+      "id": "44e4",
+      "username": "rudra",
+      "fullname": "rudra narayan",
+      "email": "rudra@gmail.com",
+      "password": "123",
+      "mobileno": "12345678",
+      "role": "admin"
+    },
+    {
+      "id": "a822",
+      "username": "aditya",
+      "fullname": "Aditya Anshuman Sahoo",
+      "email": "adityaanshuman1@gmail.com",
+      "password": "aditya@123",
+      "mobileno": "6371922404",
+      "role": "admin"
+    }
+  ],
+  "categories": [
+    {
+      "id": "0ac7",
+      "name": "Microcontroller",
+      "notes": "mind",
+      "color": "#38bdf8",
+      "userId": "95c1",
+      "components": [
+        {
+          "id": "1",
+          "name": "hvkscdbefj",
+          "price": 122,
+          "total": 24,
+          "inUse": 21,
+          "logs": [
+            {
+              "person": "gudu",
+              "quantity": 22,
+              "date": "2026-02-22"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "name": "micro",
+          "price": 80,
+          "total": 119,
+          "inUse": 0,
+          "logs": []
+        },
+        {
+          "id": "3",
+          "name": "dtata",
+          "price": 40,
+          "total": 12,
+          "inUse": 2,
+          "logs": []
+        }
+      ]
+    },
+    {
+      "id": "2541",
+      "name": "motor",
+      "notes": "sagddhnd",
+      "color": "#3af8b9",
+      "userId": "95c1",
+      "components": [
+        {
+          "id": "1",
+          "name": "motorrishi",
+          "price": 400,
+          "total": 8,
+          "inUse": 6,
+          "logs": []
+        }
+      ]
+    }
+  ]
+}
